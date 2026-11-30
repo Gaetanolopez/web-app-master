@@ -1,0 +1,2 @@
+# Deployment
+Read release candidate commit and CI evidence. Verify provider terms, quotas, costs and environment variables; use staging/preview where authorised. Verify smoke tests, HTTPS, access controls, logging, migrations and backups. Document last known-good release and rollback. Request explicit approval before public production launch, DNS, paid resources or destructive changes. After approved release, verify live health and critical user flows. Record release URL, commit, time and outcome. Stop/rollback on serious failure according to approved plan.

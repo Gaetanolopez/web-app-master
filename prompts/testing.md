@@ -1,0 +1,2 @@
+# Testing
+Derive cases from acceptance criteria. Run unit, integration and end-to-end checks as applicable; test invalid inputs, permission boundaries, error recovery, mobile layouts and keyboard navigation. Use isolated synthetic data. Reproduce bugs and open issues with steps, severity, expected/actual result and evidence. Never claim passes from code inspection alone. Done: recorded results for target commit, no unresolved launch-blocking defects.

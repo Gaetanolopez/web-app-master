@@ -1,0 +1,2 @@
+# Architecture
+Choose the simplest suitable stack; compare cost, maintenance, portability and provider limits. Default to static/browser-only when possible; add server/database/auth only where necessary. Document routes, components, API contracts, data model, access policy, threat model, environment separation, hosting and backup/rollback plan. Specify migrations and versioning. Do not create paid resources. Done: approved architecture decision record and implementation backlog.

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "tasks": {
+    "P01": {
+      "status": "pending",
+      "owner": null,
+      "branch": null,
+      "evidence": [],
+      "blocker": null
+    },
+    "A01": {
+      "status": "pending",
+      "owner": null,
+      "branch": null,
+      "evidence": [],
+      "blocker": null
+    },
+    "U01": {
+      "status": "pending",
+      "owner": null,
+      "branch": null,
+      "evidence": [],
+      "blocker": null
+    },
+    "D01": {
+      "status": "pending",
+      "owner": null,
+      "branch": null,
+      "evidence": [],
+      "blocker": null
+    },
+    "T01": {
+      "status": "pending",
+      "owner": null,
+      "branch": null,
+      "evidence": [],
+      "blocker": null
+    },
+    "S01": {
+      "status": "pending",
+      "owner": null,
+      "branch": null,
+      "evidence": [],
+      "blocker": null
+    },
+    "R01": {
+      "status": "pending",
+      "owner": null,
+      "branch": null,
+      "evidence": [],
+      "blocker": null
+    },
+    "M01": {
+      "status": "pending",
+      "owner": null,
+      "branch": null,
+      "evidence": [],
+      "blocker": null
+    },
+    "G01": {
+      "status": "pending",
+      "owner": null,
+      "branch": null,
+      "evidence": [],
+      "blocker": null
+    },
+    "O01": {
+      "status": "pending",
+      "owner": null,
+      "branch": null,
+      "evidence": [],
+      "blocker": null
+    }
+  },
+  "events": []
+}

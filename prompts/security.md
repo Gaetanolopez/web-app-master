@@ -1,0 +1,2 @@
+# Security
+Review threat model, authentication, authorisation and tenant isolation, injection/XSS/CSRF risks, secret handling, data minimisation, retention/deletion, dependencies, headers, abuse controls and logs. Use authorised local/preview tests, not scans against unrelated services. Review backups and recovery. Record severity, evidence, mitigation and retest. Block release on unresolved critical/high risks. No guarantee of absolute security; seek specialist review for sensitive or regulated use.

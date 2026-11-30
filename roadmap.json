@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "tasks": [
+    {
+      "id": "P01",
+      "workflow": "product",
+      "title": "Define and approve problem, audience and MVP",
+      "dependencies": [],
+      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+    },
+    {
+      "id": "A01",
+      "workflow": "architecture",
+      "title": "Approve architecture, data design and threat model",
+      "dependencies": [
+        "P01"
+      ],
+      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+    },
+    {
+      "id": "U01",
+      "workflow": "design",
+      "title": "Define user journeys and accessible UI spec",
+      "dependencies": [
+        "A01"
+      ],
+      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+    },
+    {
+      "id": "D01",
+      "workflow": "development",
+      "title": "Scaffold selected stack and implement approved vertical slice",
+      "dependencies": [
+        "U01"
+      ],
+      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+    },
+    {
+      "id": "T01",
+      "workflow": "testing",
+      "title": "Run functional and regression checks",
+      "dependencies": [
+        "D01"
+      ],
+      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+    },
+    {
+      "id": "S01",
+      "workflow": "security",
+      "title": "Review and resolve launch-blocking findings",
+      "dependencies": [
+        "D01"
+      ],
+      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+    },
+    {
+      "id": "R01",
+      "workflow": "deployment",
+      "title": "Verify preview, rollback and obtain launch approval",
+      "dependencies": [
+        "T01",
+        "S01"
+      ],
+      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+    },
+    {
+      "id": "M01",
+      "workflow": "monetisation",
+      "title": "Evaluate pricing and test billing if approved",
+      "dependencies": [
+        "P01"
+      ],
+      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+    },
+    {
+      "id": "G01",
+      "workflow": "marketing",
+      "title": "Define acquisition, public pages and analytics",
+      "dependencies": [
+        "P01"
+      ],
+      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+    },
+    {
+      "id": "O01",
+      "workflow": "maintenance",
+      "title": "Monitor released product and triage improvements",
+      "dependencies": [
+        "R01"
+      ],
+      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+    }
+  ]
+}

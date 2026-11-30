@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": null,
+    "idea": null,
+    "target_users": null,
+    "repository": null,
+    "stack": null,
+    "environment": "local"
+  },
+  "budget": {
+    "currency": "GBP",
+    "approved_incremental_monthly": 0,
+    "paid_services_require_approval": true
+  },
+  "approvals": {
+    "public_launch": false,
+    "live_billing": false,
+    "domain_changes": false,
+    "destructive_migrations": false
+  },
+  "workflow": {
+    "integration_writer": null,
+    "max_parallel_writers_per_path": 1,
+    "default_branch": "main",
+    "require_review": true
+  }
+}
