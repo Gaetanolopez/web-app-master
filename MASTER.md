@@ -1,10 +1,11 @@
-# Master plan
+# Master plan — MVP first
 
 ## Entry points
 
 | Command | Instructions |
 |---|---|
 | Initialise Web App | [Product research](prompts/product.md) |
+| Continue | Next ready task across the MVP workflow |
 | Continue Product Research | [Product research](prompts/product.md) |
 | Continue Architecture | [Architecture](prompts/architecture.md) |
 | Continue UI UX | [Design](prompts/design.md) |
@@ -16,14 +17,18 @@
 | Continue SEO Marketing | [Marketing](prompts/marketing.md) |
 | Continue Maintenance | [Maintenance](prompts/maintenance.md) |
 
-## Universal execution prompt
+## Default: private MVP
 
-Read this file, AGENTS.md, config.json, roadmap.json, progress.json, the applicable prompt, current repository branch, issues and open PRs. Confirm the exact project and scope. If Continue is ambiguous, use the established conversation workflow or ask for its name. Select the earliest ready task for that workflow whose dependencies are complete. If none exists, report why. Read actual code and previous evidence, not chat memory. Claim the task on a fresh branch and record ownership in its GitHub issue (or coordinate with the sole writer when issue access is unavailable). Recheck current state immediately before writes. Execute one bounded task with available tools, write code and tests where applicable, inspect diffs, run applicable checks and record actual output. Open a PR and include a rollback plan. Update progress only with evidence: a branch proposal is review, never done; mark done after verified merge and relevant acceptance checks. Keep an event record. If connector cannot run tests, use an authorised CI or coding environment; otherwise mark blocked. Do not pretend to have run tools. Stop on failed checks, dependencies, conflicts, access limits, approvals or costs. Report task, files, tests, evidence, blocker and next task. Continue may execute successive independent units only within the current turn's limits; no unattended work is implied. Notify user at every milestone completion.
+Build a useful, demonstrable app before investing in production preparation. Capture the idea and essential scope; treat ordinary reversible implementation choices as delegated. Pick the simplest stack, sketch the primary flows, implement working features and smoke-test them. Product, architecture and design may be completed in one pass and development may proceed in the same turn. Use local or genuinely access-restricted free previews with synthetic data. Do not require separate approvals for routine plans, design decisions, every feature, or every task.
 
-## Workflow coordination
+## Execution
 
-Research owns product requirements; architecture owns ADRs, interfaces and dependency decisions; design owns design specs; development owns source and migrations; testing owns test plans and tests; security owns findings; deployment owns release procedures; monetisation owns pricing and payment specs; marketing owns public content and analytics specs; maintenance owns triage. Route fixes through development unless a scoped PR explicitly transfers ownership. Read-only work may run in parallel. Never edit the same path in concurrent branches without coordination. Reconcile latest main before merging; no force push. Use one integration writer to reconcile progress.json and roadmap.json. Issue claims are not atomic locks. If exclusive ownership cannot be established, defer writes. Never merge conflicting changes blindly.
+Read this file, AGENTS.md, config.json, roadmap.json, progress.json and relevant prompts. Confirm repository, current branch and scope. Use actual code and recorded evidence. Prioritise the core P01 → A01/U01 → D01 → T01 → V01 path; optional commercial research must not delay it. Continue through ready related tasks within the current turn and tools, without asking for another Continue at each checkpoint. Batch related reversible changes on a branch; a sole writer can use one PR per coherent milestone instead of per feature. Respect existing repository protection and required checks; never bypass them. For private MVP integration, no separate owner review is required by this workflow unless existing repository rules or risk require it. Record concise progress, actual test results, next action and material assumptions. Recheck the base before integrating; never claim an unmerged proposal is merged, or unrun tests are passed. If testing is unavailable, mark it unverified and continue independent safe work. Fix failures affecting the current feature before declaring it working. No unattended execution is implied.
 
-## Lifecycle gates
+## Owner decision and production preparation
 
-Product problem and scope approved → architecture and threat model approved → accessible design and acceptance criteria → implementation and integration → passing tests and security review → preview verification → owner approval for public launch → monitored release → maintenance. Monetisation and marketing research may run early, but real billing and public distribution require approval. No task may bypass prerequisites. Repeat feature cycle as needed; audit each release for regression and scope drift.
+After a working, functionally tested private MVP, present the demo and known limitations. V01 records the owner's explicit decision to proceed to production preparation; set approvals.production_preparation=true only on that decision. If not approved, iterate or archive without spending time on release hardening. S01 and R01 must remain gated by that decision. Full threat modelling, security audit, comprehensive regression, launch documentation, production monitoring, scaling, legal/compliance review where applicable, and recovery rehearsal belong here. Resolve release-blocking findings and verify access controls and rollback. Public launch, real billing, real customer data, DNS changes, destructive migrations and expenditure remain separately approval-gated. Production preparation is not permission to launch.
+
+## Coordination
+
+Use one integration writer per path; no force push, conflicting writes or fabricated evidence. Separate workflow chats are optional. Keep lightweight progress in GitHub; use issues when helpful, not as mandatory ceremony for every private MVP task. Notify the owner when the MVP is ready for evaluation or genuinely blocked. Preserve repository and cost boundaries at all stages.
