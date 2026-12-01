@@ -4,64 +4,74 @@
     {
       "id": "P01",
       "workflow": "product",
-      "title": "Define and approve problem, audience and MVP",
+      "title": "Capture problem, audience and practical MVP scope",
       "dependencies": [],
-      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+      "acceptance": "Record core flows, assumptions and scope; no separate routine approval."
     },
     {
       "id": "A01",
       "workflow": "architecture",
-      "title": "Approve architecture, data design and threat model",
+      "title": "Select simplest architecture and essential safeguards",
       "dependencies": [
         "P01"
       ],
-      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+      "acceptance": "Record lightweight stack/data decisions; formal threat model deferred to S01."
     },
     {
       "id": "U01",
       "workflow": "design",
-      "title": "Define user journeys and accessible UI spec",
+      "title": "Sketch primary user journeys and accessible UI",
       "dependencies": [
-        "A01"
+        "P01"
       ],
-      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+      "acceptance": "Primary flows and acceptance criteria; no separate design approval."
     },
     {
       "id": "D01",
       "workflow": "development",
-      "title": "Scaffold selected stack and implement approved vertical slice",
+      "title": "Build working private MVP in coherent increments",
       "dependencies": [
+        "A01",
         "U01"
       ],
-      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+      "acceptance": "Core flows implemented with essential safeguards; record integration and focused checks."
     },
     {
       "id": "T01",
       "workflow": "testing",
-      "title": "Run functional and regression checks",
+      "title": "Functionally test private MVP and prepare demo",
       "dependencies": [
         "D01"
       ],
-      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+      "acceptance": "Core flows tested with synthetic data; report actual results and known limitations."
+    },
+    {
+      "id": "V01",
+      "workflow": "testing",
+      "title": "Owner evaluates MVP and decides whether to prepare for production",
+      "dependencies": [
+        "T01"
+      ],
+      "acceptance": "Explicit owner approval recorded and approvals.production_preparation true; otherwise iterate or stop."
     },
     {
       "id": "S01",
       "workflow": "security",
-      "title": "Review and resolve launch-blocking findings",
+      "title": "Perform production security and release-readiness review",
       "dependencies": [
-        "D01"
+        "V01"
       ],
-      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+      "acceptance": "Complete formal threat model, security and regression review; resolve launch-blocking findings."
     },
     {
       "id": "R01",
       "workflow": "deployment",
-      "title": "Verify preview, rollback and obtain launch approval",
+      "title": "Verify production candidate and obtain explicit public launch approval",
       "dependencies": [
         "T01",
         "S01"
       ],
-      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+      "acceptance": "Verify release, rollback and separate public launch approval; no public launch by default."
     },
     {
       "id": "M01",
@@ -70,7 +80,7 @@
       "dependencies": [
         "P01"
       ],
-      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+      "acceptance": "Optional research during MVP; no real billing without explicit approval."
     },
     {
       "id": "G01",
@@ -79,7 +89,7 @@
       "dependencies": [
         "P01"
       ],
-      "acceptance": "See applicable workflow prompt; record evidence and owner approval where required."
+      "acceptance": "Optional research during MVP; no public distribution without approval."
     },
     {
       "id": "O01",

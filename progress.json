@@ -70,6 +70,13 @@
       "branch": null,
       "evidence": [],
       "blocker": null
+    },
+    "V01": {
+      "status": "pending",
+      "owner": null,
+      "branch": null,
+      "evidence": [],
+      "blocker": null
     }
   },
   "events": []
