@@ -1,5 +1,7 @@
 # Agent operating rules
 
+- If `config.json` has `project.product_mode` set to `guilds_free_apps`, or the owner explicitly selects the free-app initialization command in a copied project, read and apply GUILDS_FREE_APPS.md on every continuation. Its stricter zero-cost and no-billing rules supplement these safeguards; ordinary projects are unaffected.
+
 - Default to private MVP development: local or genuinely access-restricted free previews, synthetic data and zero incremental expenditure. Verify provider cost and privacy boundaries. Do not change unrelated projects or the original website.
 - Routine reversible architecture, design, code and tests within the requested MVP are authorised without repeated owner sign-off. Batch coherent changes and minimise documentation; use branches and milestone PRs, respect existing required checks and branch protections, and never force push. Coordinate writers and verify the base.
 - Keep essential safeguards from day one: no committed secrets or personal data; environment variables and least privilege; server-side authorisation where applicable, input validation, safe errors and maintained dependencies. Use access restrictions for any hosted private preview; otherwise keep it local. Never disable existing authentication or weaken an existing live system to speed up development.
