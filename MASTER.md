@@ -4,6 +4,7 @@
 
 | Command | Instructions |
 |---|---|
+| Initialise Guilds AI Free App: [idea] | [Guilds AI Free Apps profile](GUILDS_FREE_APPS.md), then product research |
 | Initialise Web App | [Product research](prompts/product.md) |
 | Continue | Next ready task across the MVP workflow |
 | Continue Product Research | [Product research](prompts/product.md) |
@@ -16,6 +17,10 @@
 | Continue Monetisation | [Monetisation](prompts/monetisation.md) |
 | Continue SEO Marketing | [Marketing](prompts/marketing.md) |
 | Continue Maintenance | [Maintenance](prompts/maintenance.md) |
+
+## Optional product mode
+
+For the explicit `Initialise Guilds AI Free App: [idea]` command, read and activate [GUILDS_FREE_APPS.md](GUILDS_FREE_APPS.md) in the copied project repository. On every continuation, check `config.json` for `project.product_mode == guilds_free_apps` and apply that profile before the relevant workflow. Keep `workflow.mode` as `private_mvp`; default commercial projects and the existing approval gates are unchanged.
 
 ## Default: private MVP
 
